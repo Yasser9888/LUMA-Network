@@ -2,14 +2,14 @@
     "payload": {
         "kind": "update",
         "product": "network",
-        "version": "26.11.17",
-        "download_url": "https://github.com/Yasser9888/LUMA-Network/releases/download/v26.11.17/LUMA_Network_Setup_v26.11.17.exe",
-        "sha256": "376cb21e7a625ace0d62c11c6606a21e3486268c53b9e6a198b30fd8c0e2dfbe",
-        "size": 340452017,
-        "issued_at": 1794916423,
-        "expires_at": 1797508423,
-        "release_notes": ""
+        "version": "26.11.22",
+        "download_url": "https://github.com/Yasser9888/LUMA-Network/releases/download/v26.11.22/LUMA_Network_Setup_v26.11.22.exe",
+        "sha256": "f5ac58b2f42a370705f2a681c4f3a5467ea8b52ae9c5ca4ed5e36701ea36502c",
+        "size": 340705998,
+        "issued_at": 1795348889,
+        "expires_at": 1797940889,
+        "release_notes": "LUMA Network 26.11.22\n\n- Adds authenticated iPhone file browsing, original downloads and previews through LUMA System.\n- Runs Rename, recoverable Trash/Restore and Nest on the selected Windows computer with durable retry protection.\n- Exposes safe roll defaults and generated Nest outputs, preserving source artwork.\n- Reuses verified automatic caches when a delayed catalogue arrives, avoiding repeated transfers.\n\nMobile controls require LUMA System 26.11.22 and LUMA Mobile 1.2 or later. Background iPhone alerts use the optional LUMA Alerts Home Screen companion.\n\nVerified: 450 source tests (3 declared environment skips), protected native/runtime/worker gates, all 20 extracted-installer groups, all 18 native source bindings and 22 extracted mobile/Qt cases. Physical multi-PC printing and iPhone delivery remain deployment checks."
     },
     "key_id": "luma-network-update-20261010",
-    "signature": "gdCsWqzkA72tL5/ciozYu9QQDzp18he0yEb34Dubgbtpecs2VFPN/B2dbG5IkChaRlQBOawcvdGt5l1q8UYABg=="
+    "signature": "XK9JpmsIeXFzKym8AiUWCH4EDXE6Mq4gmAhjnU0YE8ip5O8XstLD3mpUeYHUIg8rEnSIcPGGUFrwE+yWQ02nBw=="
 }
