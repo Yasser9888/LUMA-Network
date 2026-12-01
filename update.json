@@ -2,14 +2,14 @@
     "payload": {
         "kind": "update",
         "product": "network",
-        "version": "26.11.22",
-        "download_url": "https://github.com/Yasser9888/LUMA-Network/releases/download/v26.11.22/LUMA_Network_Setup_v26.11.22.exe",
-        "sha256": "f5ac58b2f42a370705f2a681c4f3a5467ea8b52ae9c5ca4ed5e36701ea36502c",
-        "size": 340705998,
-        "issued_at": 1795348889,
-        "expires_at": 1797940889,
-        "release_notes": "LUMA Network 26.11.22\n\n- Adds authenticated iPhone file browsing, original downloads and previews through LUMA System.\n- Runs Rename, recoverable Trash/Restore and Nest on the selected Windows computer with durable retry protection.\n- Exposes safe roll defaults and generated Nest outputs, preserving source artwork.\n- Reuses verified automatic caches when a delayed catalogue arrives, avoiding repeated transfers.\n\nMobile controls require LUMA System 26.11.22 and LUMA Mobile 1.2 or later. Background iPhone alerts use the optional LUMA Alerts Home Screen companion.\n\nVerified: 450 source tests (3 declared environment skips), protected native/runtime/worker gates, all 20 extracted-installer groups, all 18 native source bindings and 22 extracted mobile/Qt cases. Physical multi-PC printing and iPhone delivery remain deployment checks."
+        "version": "26.11.30",
+        "download_url": "https://github.com/Yasser9888/LUMA-Network/releases/download/v26.11.30/LUMA_Network_Setup_v26.11.30.exe",
+        "sha256": "6e6159d0816a16d37ae01ce5ac951eedacaeaee7ded1527f47b67e23d97dcf77",
+        "size": 340825204,
+        "issued_at": 1796108889,
+        "expires_at": 1798700889,
+        "release_notes": "LUMA Network 26.11.30\n\n- Keeps old cached work out of the active list after Trash, Refresh, restart and delayed updates, using the latest authenticated owner inventory.\n- Adds an actual iPhone Nest preview, selection of the Windows output folder, and Save of the exact reviewed layout.\n- Checks current artwork and logical Trash state before publishing finished rolls.\n- Preserves recoverable source Trash and prevents misleading Rename success for managed copies belonging to another computer. Owned files and deliberate Downloads copies remain renamable.\n\nUse LUMA System 26.11.30 and LUMA Mobile 1.3.0 for the new mobile workflow. Update every System and Network computer. A legacy managed cache waits for one authenticated owner catalogue on its first update; previously validated inventories remain available offline."
     },
     "key_id": "luma-network-update-20261010",
-    "signature": "XK9JpmsIeXFzKym8AiUWCH4EDXE6Mq4gmAhjnU0YE8ip5O8XstLD3mpUeYHUIg8rEnSIcPGGUFrwE+yWQ02nBw=="
+    "signature": "yTxYH8PCdPboXhvM5jGdY4BtfVUKGEv1XzhQjS2KhdbCury6LqlgrhHe0NhmJlasVvjmLCI3kCImDtLXenZOBA=="
 }
