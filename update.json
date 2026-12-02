@@ -2,14 +2,14 @@
     "payload": {
         "kind": "update",
         "product": "network",
-        "version": "26.11.30",
-        "download_url": "https://github.com/Yasser9888/LUMA-Network/releases/download/v26.11.30/LUMA_Network_Setup_v26.11.30.exe",
-        "sha256": "6e6159d0816a16d37ae01ce5ac951eedacaeaee7ded1527f47b67e23d97dcf77",
-        "size": 340825204,
-        "issued_at": 1796108889,
-        "expires_at": 1798700889,
-        "release_notes": "LUMA Network 26.11.30\n\n- Keeps old cached work out of the active list after Trash, Refresh, restart and delayed updates, using the latest authenticated owner inventory.\n- Adds an actual iPhone Nest preview, selection of the Windows output folder, and Save of the exact reviewed layout.\n- Checks current artwork and logical Trash state before publishing finished rolls.\n- Preserves recoverable source Trash and prevents misleading Rename success for managed copies belonging to another computer. Owned files and deliberate Downloads copies remain renamable.\n\nUse LUMA System 26.11.30 and LUMA Mobile 1.3.0 for the new mobile workflow. Update every System and Network computer. A legacy managed cache waits for one authenticated owner catalogue on its first update; previously validated inventories remain available offline."
+        "version": "26.12.2",
+        "download_url": "https://github.com/Yasser9888/LUMA-Network/releases/download/v26.12.2/LUMA_Network_Setup_v26.12.2.exe",
+        "sha256": "9b43db9d3b65c63ae40ccb24f4a07405e1d61bc13891e40730c3469d3b538748",
+        "size": 340829430,
+        "issued_at": 1796200108,
+        "expires_at": 1798792108,
+        "release_notes": "## LUMA Network 26.12.2\n\n- **Artwork preview.** A file from LUMA System could leave Preview waiting after the request was refused or the transfer failed. Preview now explains what happened and lets the operator try again by reopening the file. If the same file is already being received, Preview can use that transfer.\n- **File identity.** The preview responds to the selected job revision. An unrelated transfer or an older revision cannot change the status of the preview being viewed.\n\n## بە کوردی\n\n- **پێشبینینی فایل.** پێشتر کاتێک فایل لە LUMA System نەدەگەیشت، Preview لە چاوەڕوانیدا دەمابوو. ئێستا هۆکاری دۆخەکە پیشان دەدرێت و دەتوانیت بە کردنەوەی فایل دووبارە هەوڵ بدەیتەوە. دۆخی هەر Preview بە هەمان فایل و وەشانی فایلەکە دەبەسترێت."
     },
     "key_id": "luma-network-update-20261010",
-    "signature": "yTxYH8PCdPboXhvM5jGdY4BtfVUKGEv1XzhQjS2KhdbCury6LqlgrhHe0NhmJlasVvjmLCI3kCImDtLXenZOBA=="
+    "signature": "6YvxBLk6RyB0INCIl3Vn3s9Nhn2pIJ9qHe/1BTalyrDjEXhe2knVYhDVXIcwMWDd/Vx2WKqr6jbJMpZsgrJCCQ=="
 }
