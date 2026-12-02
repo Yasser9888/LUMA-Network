@@ -2,14 +2,14 @@
     "payload": {
         "kind": "update",
         "product": "network",
-        "version": "26.12.2",
-        "download_url": "https://github.com/Yasser9888/LUMA-Network/releases/download/v26.12.2/LUMA_Network_Setup_v26.12.2.exe",
-        "sha256": "9b43db9d3b65c63ae40ccb24f4a07405e1d61bc13891e40730c3469d3b538748",
-        "size": 340829430,
-        "issued_at": 1796200108,
-        "expires_at": 1798792108,
-        "release_notes": "## LUMA Network 26.12.2\n\n- **Artwork preview.** A file from LUMA System could leave Preview waiting after the request was refused or the transfer failed. Preview now explains what happened and lets the operator try again by reopening the file. If the same file is already being received, Preview can use that transfer.\n- **File identity.** The preview responds to the selected job revision. An unrelated transfer or an older revision cannot change the status of the preview being viewed.\n\n## بە کوردی\n\n- **پێشبینینی فایل.** پێشتر کاتێک فایل لە LUMA System نەدەگەیشت، Preview لە چاوەڕوانیدا دەمابوو. ئێستا هۆکاری دۆخەکە پیشان دەدرێت و دەتوانیت بە کردنەوەی فایل دووبارە هەوڵ بدەیتەوە. دۆخی هەر Preview بە هەمان فایل و وەشانی فایلەکە دەبەسترێت."
+        "version": "26.12.3",
+        "download_url": "https://github.com/Yasser9888/LUMA-Network/releases/download/v26.12.3/LUMA_Network_Setup_v26.12.3.exe",
+        "sha256": "341176f4c136c4e95450ed6d505298bf1889048c0737aa971c6361d10b944551",
+        "size": 340922636,
+        "issued_at": 1796248952,
+        "expires_at": 1798840952,
+        "release_notes": "## LUMA Network 26.12.3\n\n- **Customer rolls.** Assign a short customer name from the file menu. The artwork card shows the name in bold dark text on the customer's color. Enable **Nest by customer** to preview and export a separate continuous roll for each customer and material.\n- **Non Space.** Mark selected artwork for 0.50 cm spacing between marked copies. The roll preview outlines those copies in red. Enabled separation marks also render in red on the saved roll.\n- **Print issues.** Mark artwork in red with a reason such as material out of stock, a printer problem, or artwork that needs review.\n- **Fast Print and sync.** Fast Print places urgent artwork at the top of the list. Priorities, customer marks, spacing and issue reasons sync between paired Network PCs. Saved changes replay after reconnect, and newer clears supersede older marks.\n\n## بە کوردی\n\n- **ڕۆڵی کڕیار.** لە لیستی کلیکی ڕاست ناوی کورتی کڕیار دیاری بکە. ناوەکە بە ڕەشی تۆخ لەسەر ڕەنگی تایبەتی کڕیار دەردەکەوێت. **Nest by customer** بۆ هەر کڕیار و ماددەیەک ڕۆڵێکی بەردەوامی جیاواز دروست دەکات.\n- **Non Space.** بۆشایی نێوان دوو پارچەی نیشانکراو **0.50 cm**ـە. ستروکەکە لە پێشبینین سوورە. کاتێک **Separation Marks** چالاکە، لە ڕۆڵی پاشەکەوتکراویش سوورە.\n- **کێشەی چاپ.** نیشانی سوور هۆکارەکە پیشان دەدات، وەک نەمانی ماددە، کێشەی چاپکەر یان پێویستی بە پشکنینی فایل.\n- **Fast Print و سینک.** فایلە پەلەدارەکان دێنە سەرەوەی لیست. پێشینە، ناو و ڕەنگی کڕیار، بۆشایی و هۆکاری کێشە لەنێوان Networkـە Pair کراوەکان سینک دەبن و دوای گەڕانەوە لە Offline نوێ دەبنەوە."
     },
     "key_id": "luma-network-update-20261010",
-    "signature": "6YvxBLk6RyB0INCIl3Vn3s9Nhn2pIJ9qHe/1BTalyrDjEXhe2knVYhDVXIcwMWDd/Vx2WKqr6jbJMpZsgrJCCQ=="
+    "signature": "9a6XdrCuheG6sYNhuGqLiqP5Fyl0REcpfRsmUQdRpKR6VF9IcLc4XVRGxYaXGG4aPTPHUyCc3MBpM2OkcXqoCg=="
 }
