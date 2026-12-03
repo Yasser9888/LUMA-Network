@@ -2,14 +2,14 @@
     "payload": {
         "kind": "update",
         "product": "network",
-        "version": "26.12.5",
-        "download_url": "https://github.com/Yasser9888/LUMA-Network/releases/download/v26.12.5/LUMA_Network_Setup_v26.12.5.exe",
-        "sha256": "99b376d5343e06704aee068c33f0c8fc15d90f0ce13606bf5ffb29191a65775a",
-        "size": 341002887,
-        "issued_at": 1796293299,
-        "expires_at": 1798885299,
-        "release_notes": "## LUMA Network 26.12.5\n\n- **Live ring preview.** Edit Rings and Ring Defaults now show a scaled sheet beside the controls. Ring count, diameter, color, spacing and edge insets update the visible marks as you edit. Hover a mark to see its position from the left and top.\n- **Artwork dimensions.** The preview uses the physical dimensions of the selected artwork when available. Ring Defaults and files without confirmed dimensions show a labeled 100 × 200 cm sample. The editor flags an arrangement that cannot fit the selected artwork before saving.\n\n## بە کوردی\n\n- **پێشبینینی زیندووی حەڵقە.** لە **Edit Rings** و **Ring Defaults** پارچەکە لە تەنیشت ڕێکخستنەکان دەردەکەوێت. کاتێک ژمارە، قطر، ڕەنگ، بۆشایی یان دووری لە لێوار دەگۆڕیت، حەڵقەکان هەمان کات لە شوێنی نوێ پیشان دەدرێن.\n- **قەبارەی پارچە.** بۆ فایلی قەبارە دیاریکراو، پێشبینین بە قەبارەی ڕاستەقینەی فایلەکەیە. لە بنەڕەت یان کاتێک قەبارەی فایل بەردەست نییە، نموونەی **100×200 cm** بە ناوی نموونە دیارە. ئەگەر حەڵقەکان لە قەبارەی فایلی دیاریکراودا جێیان نەبێتەوە، پەیامەکە پێش پاشەکەوتکردن دەردەکەوێت."
+        "version": "26.12.6",
+        "download_url": "https://github.com/Yasser9888/LUMA-Network/releases/download/v26.12.6/LUMA_Network_Setup_v26.12.6.exe",
+        "sha256": "a53ff351b00fa170c75f3436a5053ebbb4266dd8f23108fb76ab52fe32aeec5d",
+        "size": 341006404,
+        "issued_at": 1796297330,
+        "expires_at": 1798889330,
+        "release_notes": "## LUMA Network 26.12.6\n\n- Detailed rolls now finish Mobile Nest Preview by fitting the complete preview image into the transfer limit. The original artwork and the exported print resolution retain their original quality.\n- Mobile preview computes in the background without opening a desktop Nest window. Selecting Save still exports the reviewed layout.\n- Mobile file listings and saved Nest results include the file's modification time when available. The matching System and Mobile updates show the newest files first.\n\n## بە کوردی\n\n- پێشبینینی ڕۆڵی پڕوردەکاری لە مۆبایل بە تەواوی دەردەکەوێت. قەبارەی وێنەی پێشبینین بۆ ناردن گونجاو دەکرێت و کوالێتی فایلە سەرەکییەکان و ڕۆڵی چاپ پارێزراون.\n- پێشبینینی مۆبایل لە پشتەوە حیساب دەکرێت. هەڵبژاردنی Save هەمان ڕۆڵی پێشبینیکراو پاشەکەوت دەکات.\n- بەروار و کاتی فایل و ڕۆڵی پاشەکەوتکراو بۆ مۆبایل دەنێردرێن. لەگەڵ وەشانی نوێی System و Mobile، فایلە نوێترینەکان لە سەرەوە دەردەکەون."
     },
     "key_id": "luma-network-update-20261010",
-    "signature": "BElFhzuXPqUo7HmHt4CdWRNyClK5t0ERTLAiVmtT6CPcnRzLMLJsZOZRYWCoCFLr0/zr4i7Sht6H0b3uioohDA=="
+    "signature": "AbCJFgatxjb9YBslvEAEjvqNprtu9y0wglF72/TzNf+hwW3XcLg5ZMIB7PYDFurMaqrIwKSNC6YvCy9vmOSlCw=="
 }
