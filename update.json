@@ -2,14 +2,14 @@
     "payload": {
         "kind": "update",
         "product": "network",
-        "version": "26.12.3",
-        "download_url": "https://github.com/Yasser9888/LUMA-Network/releases/download/v26.12.3/LUMA_Network_Setup_v26.12.3.exe",
-        "sha256": "341176f4c136c4e95450ed6d505298bf1889048c0737aa971c6361d10b944551",
-        "size": 340922636,
-        "issued_at": 1796248952,
-        "expires_at": 1798840952,
-        "release_notes": "## LUMA Network 26.12.3\n\n- **Customer rolls.** Assign a short customer name from the file menu. The artwork card shows the name in bold dark text on the customer's color. Enable **Nest by customer** to preview and export a separate continuous roll for each customer and material.\n- **Non Space.** Mark selected artwork for 0.50 cm spacing between marked copies. The roll preview outlines those copies in red. Enabled separation marks also render in red on the saved roll.\n- **Print issues.** Mark artwork in red with a reason such as material out of stock, a printer problem, or artwork that needs review.\n- **Fast Print and sync.** Fast Print places urgent artwork at the top of the list. Priorities, customer marks, spacing and issue reasons sync between paired Network PCs. Saved changes replay after reconnect, and newer clears supersede older marks.\n\n## بە کوردی\n\n- **ڕۆڵی کڕیار.** لە لیستی کلیکی ڕاست ناوی کورتی کڕیار دیاری بکە. ناوەکە بە ڕەشی تۆخ لەسەر ڕەنگی تایبەتی کڕیار دەردەکەوێت. **Nest by customer** بۆ هەر کڕیار و ماددەیەک ڕۆڵێکی بەردەوامی جیاواز دروست دەکات.\n- **Non Space.** بۆشایی نێوان دوو پارچەی نیشانکراو **0.50 cm**ـە. ستروکەکە لە پێشبینین سوورە. کاتێک **Separation Marks** چالاکە، لە ڕۆڵی پاشەکەوتکراویش سوورە.\n- **کێشەی چاپ.** نیشانی سوور هۆکارەکە پیشان دەدات، وەک نەمانی ماددە، کێشەی چاپکەر یان پێویستی بە پشکنینی فایل.\n- **Fast Print و سینک.** فایلە پەلەدارەکان دێنە سەرەوەی لیست. پێشینە، ناو و ڕەنگی کڕیار، بۆشایی و هۆکاری کێشە لەنێوان Networkـە Pair کراوەکان سینک دەبن و دوای گەڕانەوە لە Offline نوێ دەبنەوە."
+        "version": "26.12.4",
+        "download_url": "https://github.com/Yasser9888/LUMA-Network/releases/download/v26.12.4/LUMA_Network_Setup_v26.12.4.exe",
+        "sha256": "75710305e84e72a20ba5cc55b8f521a032e541c1a9b933d6a69dfa4afd49bac8",
+        "size": 340973397,
+        "issued_at": 1796290544,
+        "expires_at": 1798882544,
+        "release_notes": "## LUMA Network 26.12.4\n\n- **Mark Rings.** Right-click an artwork file to add or remove punch marks. The factory preset places four white circles, 1 cm in diameter, with their centres 2 cm inside the corners. A black outline and centre cross make each punch point visible.\n- **Edit Rings.** Set the count, diameter, fill color, four edge insets and minimum horizontal or vertical spacing. Extra marks distribute evenly along the perimeter. The file keeps its saved settings. Change the standard for new marks through **Nest Settings → Edit Ring Defaults**.\n- **Roll preview and export.** Marks follow the artwork when it is rotated and appear on the saved roll. Paired Network PCs synchronize ring settings for the same artwork revision.\n\n## بە کوردی\n\n- **Mark Rings.** لە کلیکی ڕاستەوە خاڵەکانی حەڵقە دابنێ یان لایانببە. بنەڕەتی کارگە 4 حەڵقەی سپییە بە قطری 1 cm، ناوەندیان 2 cm لە لێوارەکانی گۆشەکانەوە. دەور و خاچی ڕەش شوێنی کونکردن دیاری دەکەن.\n- **Edit Rings.** ژمارە، قطر، ڕەنگ، دووری لە هەر چوار لێوار و کەمترین بۆشایی لەنێوان حەڵقەکان بگۆڕە. حەڵقە زیادەکان خۆکار بە یەکسانی لەسەر لێوارەکان دابەش دەبن. ڕێکخستنی هەر فایلێک پاشەکەوت دەبێت. بۆ گۆڕینی بنەڕەت، **Nest Settings → Edit Ring Defaults** هەڵبژێرە.\n- **پێشبینین و پاشەکەوتکردن.** حەڵقەکان لەگەڵ پارچەکە دەسووڕێنەوە و لە ڕۆڵی پاشەکەوتکراودا دەرکەون. ڕێکخستنەکانی حەڵقە بۆ هەمان وەشانی فایل لەنێوان Networkـە Pair کراوەکان سینک دەبن."
     },
     "key_id": "luma-network-update-20261010",
-    "signature": "9a6XdrCuheG6sYNhuGqLiqP5Fyl0REcpfRsmUQdRpKR6VF9IcLc4XVRGxYaXGG4aPTPHUyCc3MBpM2OkcXqoCg=="
+    "signature": "gqwpgoFaePofq5nmwIbteDC+bXYbdx/PmtFTqkur/ekc/Xip1G3YXVVFxL85L1aAUuO36ZiKkRx+FiHtvBU6CA=="
 }
