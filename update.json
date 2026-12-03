@@ -2,14 +2,14 @@
     "payload": {
         "kind": "update",
         "product": "network",
-        "version": "26.12.4",
-        "download_url": "https://github.com/Yasser9888/LUMA-Network/releases/download/v26.12.4/LUMA_Network_Setup_v26.12.4.exe",
-        "sha256": "75710305e84e72a20ba5cc55b8f521a032e541c1a9b933d6a69dfa4afd49bac8",
-        "size": 340973397,
-        "issued_at": 1796290544,
-        "expires_at": 1798882544,
-        "release_notes": "## LUMA Network 26.12.4\n\n- **Mark Rings.** Right-click an artwork file to add or remove punch marks. The factory preset places four white circles, 1 cm in diameter, with their centres 2 cm inside the corners. A black outline and centre cross make each punch point visible.\n- **Edit Rings.** Set the count, diameter, fill color, four edge insets and minimum horizontal or vertical spacing. Extra marks distribute evenly along the perimeter. The file keeps its saved settings. Change the standard for new marks through **Nest Settings → Edit Ring Defaults**.\n- **Roll preview and export.** Marks follow the artwork when it is rotated and appear on the saved roll. Paired Network PCs synchronize ring settings for the same artwork revision.\n\n## بە کوردی\n\n- **Mark Rings.** لە کلیکی ڕاستەوە خاڵەکانی حەڵقە دابنێ یان لایانببە. بنەڕەتی کارگە 4 حەڵقەی سپییە بە قطری 1 cm، ناوەندیان 2 cm لە لێوارەکانی گۆشەکانەوە. دەور و خاچی ڕەش شوێنی کونکردن دیاری دەکەن.\n- **Edit Rings.** ژمارە، قطر، ڕەنگ، دووری لە هەر چوار لێوار و کەمترین بۆشایی لەنێوان حەڵقەکان بگۆڕە. حەڵقە زیادەکان خۆکار بە یەکسانی لەسەر لێوارەکان دابەش دەبن. ڕێکخستنی هەر فایلێک پاشەکەوت دەبێت. بۆ گۆڕینی بنەڕەت، **Nest Settings → Edit Ring Defaults** هەڵبژێرە.\n- **پێشبینین و پاشەکەوتکردن.** حەڵقەکان لەگەڵ پارچەکە دەسووڕێنەوە و لە ڕۆڵی پاشەکەوتکراودا دەرکەون. ڕێکخستنەکانی حەڵقە بۆ هەمان وەشانی فایل لەنێوان Networkـە Pair کراوەکان سینک دەبن."
+        "version": "26.12.5",
+        "download_url": "https://github.com/Yasser9888/LUMA-Network/releases/download/v26.12.5/LUMA_Network_Setup_v26.12.5.exe",
+        "sha256": "99b376d5343e06704aee068c33f0c8fc15d90f0ce13606bf5ffb29191a65775a",
+        "size": 341002887,
+        "issued_at": 1796293299,
+        "expires_at": 1798885299,
+        "release_notes": "## LUMA Network 26.12.5\n\n- **Live ring preview.** Edit Rings and Ring Defaults now show a scaled sheet beside the controls. Ring count, diameter, color, spacing and edge insets update the visible marks as you edit. Hover a mark to see its position from the left and top.\n- **Artwork dimensions.** The preview uses the physical dimensions of the selected artwork when available. Ring Defaults and files without confirmed dimensions show a labeled 100 × 200 cm sample. The editor flags an arrangement that cannot fit the selected artwork before saving.\n\n## بە کوردی\n\n- **پێشبینینی زیندووی حەڵقە.** لە **Edit Rings** و **Ring Defaults** پارچەکە لە تەنیشت ڕێکخستنەکان دەردەکەوێت. کاتێک ژمارە، قطر، ڕەنگ، بۆشایی یان دووری لە لێوار دەگۆڕیت، حەڵقەکان هەمان کات لە شوێنی نوێ پیشان دەدرێن.\n- **قەبارەی پارچە.** بۆ فایلی قەبارە دیاریکراو، پێشبینین بە قەبارەی ڕاستەقینەی فایلەکەیە. لە بنەڕەت یان کاتێک قەبارەی فایل بەردەست نییە، نموونەی **100×200 cm** بە ناوی نموونە دیارە. ئەگەر حەڵقەکان لە قەبارەی فایلی دیاریکراودا جێیان نەبێتەوە، پەیامەکە پێش پاشەکەوتکردن دەردەکەوێت."
     },
     "key_id": "luma-network-update-20261010",
-    "signature": "gqwpgoFaePofq5nmwIbteDC+bXYbdx/PmtFTqkur/ekc/Xip1G3YXVVFxL85L1aAUuO36ZiKkRx+FiHtvBU6CA=="
+    "signature": "BElFhzuXPqUo7HmHt4CdWRNyClK5t0ERTLAiVmtT6CPcnRzLMLJsZOZRYWCoCFLr0/zr4i7Sht6H0b3uioohDA=="
 }
