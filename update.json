@@ -2,14 +2,14 @@
     "payload": {
         "kind": "update",
         "product": "network",
-        "version": "26.12.6",
-        "download_url": "https://github.com/Yasser9888/LUMA-Network/releases/download/v26.12.6/LUMA_Network_Setup_v26.12.6.exe",
-        "sha256": "a53ff351b00fa170c75f3436a5053ebbb4266dd8f23108fb76ab52fe32aeec5d",
-        "size": 341006404,
-        "issued_at": 1796297330,
-        "expires_at": 1798889330,
-        "release_notes": "## LUMA Network 26.12.6\n\n- Detailed rolls now finish Mobile Nest Preview by fitting the complete preview image into the transfer limit. The original artwork and the exported print resolution retain their original quality.\n- Mobile preview computes in the background without opening a desktop Nest window. Selecting Save still exports the reviewed layout.\n- Mobile file listings and saved Nest results include the file's modification time when available. The matching System and Mobile updates show the newest files first.\n\n## بە کوردی\n\n- پێشبینینی ڕۆڵی پڕوردەکاری لە مۆبایل بە تەواوی دەردەکەوێت. قەبارەی وێنەی پێشبینین بۆ ناردن گونجاو دەکرێت و کوالێتی فایلە سەرەکییەکان و ڕۆڵی چاپ پارێزراون.\n- پێشبینینی مۆبایل لە پشتەوە حیساب دەکرێت. هەڵبژاردنی Save هەمان ڕۆڵی پێشبینیکراو پاشەکەوت دەکات.\n- بەروار و کاتی فایل و ڕۆڵی پاشەکەوتکراو بۆ مۆبایل دەنێردرێن. لەگەڵ وەشانی نوێی System و Mobile، فایلە نوێترینەکان لە سەرەوە دەردەکەون."
+        "version": "26.12.15",
+        "download_url": "https://github.com/Yasser9888/LUMA-Network/releases/download/v26.12.15/LUMA_Network_Setup_v26.12.15.exe",
+        "sha256": "a49ed8a691a6b76a15262ed8908e43c83d44866b83e7a85b63ea56ffd79a797d",
+        "size": 341110906,
+        "issued_at": 1797535329,
+        "expires_at": 1800127329,
+        "release_notes": "## LUMA Network 26.12.15\n\n- Windows Task Manager displays the LUMA Network icon for the main application.\n- Idle refresh shares one production poller and updates the file grid less often when the list is unchanged. LAN discovery backs off after adapter errors, and stable peer catalogues avoid repeated disk writes.\n- Production reuses the existing authenticated connection to LUMA System. With both applications updated, the printer queue acknowledges received originals, follows the saved Nest output, and reports **Pending → Ready to Print → Printing → Successfully**.\n- Fast Print priority reaches the Nest planner and exported rolls. Compatible artwork can share the same roll.\n- Mobile Nest accepts the original stored Windows path and prepares large supported artwork using the print raster budget. Save continues to use the reviewed layout.\n\n## کوردی\n\n- لۆگۆی LUMA Network لە Task Manager پیشان دەدرێت.\n- لە کاتی بێکاری، نوێکردنەوەی دووبارەی لیست و نووسینەوەی دووبارەی داتا کەم کراوەتەوە.\n- لەگەڵ LUMA Systemـی نوێ، دۆخی چاپ لە Pending تا Ready to Print، Printing و Successfully دەگوازرێتەوە.\n- Fast Print لە ڕیزکردن و فایلەکەی Nest جێبەجێ دەکرێت. هەروەها پێشبینینی Nest لە مۆبایل بۆ فایلە گەورە پشتگیریکراوەکان چاک کراوە."
     },
     "key_id": "luma-network-update-20261010",
-    "signature": "AbCJFgatxjb9YBslvEAEjvqNprtu9y0wglF72/TzNf+hwW3XcLg5ZMIB7PYDFurMaqrIwKSNC6YvCy9vmOSlCw=="
+    "signature": "QwEuM6ykLN0iIpDXXBaOtOX40NSSNoRvYOqGBnuHR0ab6YE2PFeWDTWg27Bv09LvvTlPWujL9ZuyKATKKqcAAw=="
 }
