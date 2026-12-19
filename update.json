@@ -2,14 +2,14 @@
     "payload": {
         "kind": "update",
         "product": "network",
-        "version": "26.12.15",
-        "download_url": "https://github.com/Yasser9888/LUMA-Network/releases/download/v26.12.15/LUMA_Network_Setup_v26.12.15.exe",
-        "sha256": "a49ed8a691a6b76a15262ed8908e43c83d44866b83e7a85b63ea56ffd79a797d",
-        "size": 341110906,
-        "issued_at": 1797535329,
-        "expires_at": 1800127329,
-        "release_notes": "## LUMA Network 26.12.15\n\n- Windows Task Manager displays the LUMA Network icon for the main application.\n- Idle refresh shares one production poller and updates the file grid less often when the list is unchanged. LAN discovery backs off after adapter errors, and stable peer catalogues avoid repeated disk writes.\n- Production reuses the existing authenticated connection to LUMA System. With both applications updated, the printer queue acknowledges received originals, follows the saved Nest output, and reports **Pending → Ready to Print → Printing → Successfully**.\n- Fast Print priority reaches the Nest planner and exported rolls. Compatible artwork can share the same roll.\n- Mobile Nest accepts the original stored Windows path and prepares large supported artwork using the print raster budget. Save continues to use the reviewed layout.\n\n## کوردی\n\n- لۆگۆی LUMA Network لە Task Manager پیشان دەدرێت.\n- لە کاتی بێکاری، نوێکردنەوەی دووبارەی لیست و نووسینەوەی دووبارەی داتا کەم کراوەتەوە.\n- لەگەڵ LUMA Systemـی نوێ، دۆخی چاپ لە Pending تا Ready to Print، Printing و Successfully دەگوازرێتەوە.\n- Fast Print لە ڕیزکردن و فایلەکەی Nest جێبەجێ دەکرێت. هەروەها پێشبینینی Nest لە مۆبایل بۆ فایلە گەورە پشتگیریکراوەکان چاک کراوە."
+        "version": "26.12.19",
+        "download_url": "https://github.com/Yasser9888/LUMA-Network/releases/download/v26.12.19/LUMA_Network_Setup_v26.12.19.exe",
+        "sha256": "0cb2dcdb85d5c39268a243a71e0f12e88bb887ea761fd538c1e3acaaf63565b2",
+        "size": 341114374,
+        "issued_at": 1797671531,
+        "expires_at": 1800263531,
+        "release_notes": "## LUMA Network 26.12.19\n\nFixes a startup crash that could occur when an existing SQLite production database needed recovery after an interruption. Existing production jobs and local dismissals are preserved.\n\n## کوردی\n\nهەڵەی کردنەوەی LUMA Network چارەسەر کرا کاتێک داتابەیسی SQLiteـی چاپ دوای وەستانێکی ناگهانی پێویستی بە چاککردنەوە هەبوو. کارەکانی چاپ و تۆمارەکانی لابردن لە لیستی ئەم کۆمپیوتەرە دەپارێزرێن."
     },
     "key_id": "luma-network-update-20261010",
-    "signature": "QwEuM6ykLN0iIpDXXBaOtOX40NSSNoRvYOqGBnuHR0ab6YE2PFeWDTWg27Bv09LvvTlPWujL9ZuyKATKKqcAAw=="
+    "signature": "0Wwd8BV+kWLeR1lQp7969a75wecZm+ESx6SWwP8ohjT8qYXKdjCKnrrfE8arzUb6/A51CT3NMMjCwwHfaVTCAg=="
 }
