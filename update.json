@@ -2,14 +2,14 @@
     "payload": {
         "kind": "update",
         "product": "network",
-        "version": "26.12.19",
-        "download_url": "https://github.com/Yasser9888/LUMA-Network/releases/download/v26.12.19/LUMA_Network_Setup_v26.12.19.exe",
-        "sha256": "0cb2dcdb85d5c39268a243a71e0f12e88bb887ea761fd538c1e3acaaf63565b2",
-        "size": 341114374,
-        "issued_at": 1797671531,
-        "expires_at": 1800263531,
-        "release_notes": "## LUMA Network 26.12.19\n\nFixes a startup crash that could occur when an existing SQLite production database needed recovery after an interruption. Existing production jobs and local dismissals are preserved.\n\n## کوردی\n\nهەڵەی کردنەوەی LUMA Network چارەسەر کرا کاتێک داتابەیسی SQLiteـی چاپ دوای وەستانێکی ناگهانی پێویستی بە چاککردنەوە هەبوو. کارەکانی چاپ و تۆمارەکانی لابردن لە لیستی ئەم کۆمپیوتەرە دەپارێزرێن."
+        "version": "26.12.20",
+        "download_url": "https://github.com/Yasser9888/LUMA-Network/releases/download/v26.12.20/LUMA_Network_Setup_v26.12.20.exe",
+        "sha256": "9962eefbe5afc037153fb7a6227592ca8eadb3187ad4c316b9b766c3ba6086fe",
+        "size": 341572276,
+        "issued_at": 1797750447,
+        "expires_at": 1800342447,
+        "release_notes": "## LUMA Network 26.12.20\n\n- Artwork shows its original file timestamps when available and records when the verified copy arrived at the Network computer. The timestamps include seconds.\n- Nest History records saved layouts, source files, copies, rolls, and export files from this version forward. Original RIP settings can be recorded before printing and reopened in recovery.\n- Print recovery previews the saved roll and prepares a true-scale continuation or a selected piece from a verified TIFF, PNG, JPEG, BMP, or WebP roll output. Recovery saves a TIFF.\n- The optional overlap feather gradually restores full ink within the overlap. The alignment sample can be checked on the original material before the full continuation.\n- Roll Finance shows printed area, waste and reserved margins by material. It distinguishes measured roll use, operator-entered readings from the RIP and calibrated ink estimates. Open it from the LUMA logo.\n- Integration with LUMA System carries the active job from Pending through Ready to Print and Printing to Successfully after its required output files are archived.\n- Physical registration of a resumed print depends on roll alignment and the original RIP settings.\n\n## کوردی\n\n- بەروار و کاتی سەرەکیی فایل و کاتی گەیشتنی کۆپیی پشتڕاستکراوە تا چرکە پیشان دەدرێن.\n- مێژووی Nest لەم وەشانە بەدواوە چیدمان، فایلە سەرەکییەکان، کۆپی، ڕۆڵ و دەرچووەکان هەڵدەگرێت. ڕێکخستنی سەرەکیی RIP دەتوانرێت پێش چاپ تۆمار بکرێت.\n- لە پێشبینینەوە دەتوانرێت لە پێوانەی دیاریکراوی ڕۆڵ یان بە دووبارەچاپی پارچەیەکی دیاریکراو بەردەوام بێت. ئەم بەشە فایلەکانی TIFF، PNG، JPEG، BMP و WebP وەردەگرێت و دەرچووی TIFF دروست دەکات.\n- ئەگەر چالاک بکرێت، ڕەنگ لە ناو سەرپۆشینەکە هێواش هێواش پڕ دەبێتەوە. نموونەی ڕێکخستن بۆ پشکنین لەسەر هەمان ماددە بەردەستە.\n- Financeـی ڕۆڵ ڕووبەری چاپکراو، خەسارە و حاشیە بەپێی ماددە پیشان دەدات. بڕی خوێندراوەی RIP دەتوانرێت تۆمار بکرێت و خەمڵاندنی حەبەریش دیارە. لە لۆگۆی LUMA بەردەستە.\n- دۆخی چاپ لەگەڵ LUMA System هاوکات دەبێت. دوای پشتڕاستکردنەوەی فایلە پێویستەکانی ئەرشیف، کارەکە دەبێتە Successfully.\n- پێکەوەخستنی چاپی دووەم بە ڕاستیی ڕۆڵ و ڕێکخستنە سەرەکییەکانی RIP بەستراوەتەوە."
     },
     "key_id": "luma-network-update-20261010",
-    "signature": "0Wwd8BV+kWLeR1lQp7969a75wecZm+ESx6SWwP8ohjT8qYXKdjCKnrrfE8arzUb6/A51CT3NMMjCwwHfaVTCAg=="
+    "signature": "MwF9ocxy07ATsnU2bqf78/KsbQgqO3QiewLitnmy3bmSSF5IB8BrGCccsPA4Th3Thzl531rvKfjHx4kJMRkQDA=="
 }
