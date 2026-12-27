@@ -2,14 +2,14 @@
     "payload": {
         "kind": "update",
         "product": "network",
-        "version": "26.12.21",
-        "download_url": "https://github.com/Yasser9888/LUMA-Network/releases/download/v26.12.21/LUMA_Network_Setup_v26.12.21.exe",
-        "sha256": "54432ac213535d03914e8a7769187ed7960e25c40fc0c1778b3423ce92eb9da1",
-        "size": 341836842,
-        "issued_at": 1797791119,
-        "expires_at": 1800383119,
-        "release_notes": "## LUMA Network 26.12.21\n\n- Print Recovery now opens with a full-roll preview. Zoom in on the saved restart mark, adjust it to the nearest output pixel, and reopen that position from Nest History.\n- Save named and default RIP profiles for Mutoh, Flora, Mtutech, or another printer. A roll keeps the settings recorded for that specific print.\n- Paired Network computers share Nest History, recovery marks, printer profiles, and roll Finance records through LUMA System. Use a verified copy of the original output to recover on another machine.\n- Roll Finance lists every material with recorded use. Older records with insufficient geometry remain visible for review. Green shows printed area, yellow shows reserved margins, and red shows waste. The printed and waste rankings are separate.\n- Ink estimates use the saved raster's KCMY coverage and calibrated rates for the material and printer model. Recorded RIP readings appear separately. Volumes are displayed in mL or L.\n\n## کوردی\n\n- پێشبینینی Recovery تەواوی ڕۆڵ پیشان دەدات. دەتوانیت زووم بکەیت، هێڵی دەستپێکردنەوە بە وردیی پیکسڵ ڕێک بخەیت و هەمان شوێن لە مێژووی Nest بکەیتەوە.\n- ڕێکخستنی RIP بۆ Mutoh، Flora، Mtutech و چاپکەری تر بە ناو یان وەک بنەڕەت هەڵبگرە. ڕێکخستنی تۆمارکراوی هەر چاپێک لەگەڵ ڕۆڵەکەی دەمێنێتەوە.\n- کۆمپیوتەرە جووتکراوەکان لە ڕێگەی LUMA Systemـەوە مێژووی Nest، نیشانەی Recovery، پرۆفایلی چاپ و تۆمارەکانی Finance هاوکات دەکەن. بۆ Recovery لە کۆمپیوتەرێکی تر، کۆپیی پشتڕاستکراوەی دەرچووی سەرەکی بەکاربهێنە.\n- Financeـی ڕۆڵ هەموو ماددەیەک کە بەکارهێنانی تۆمار کراوە پیشان دەدات. تۆمارە کۆنەکانی پێویستیان بە پشکنین هەیە هەر دیارن. سەوز چاپە، زەرد حاشیەی تەرخانکراوە و سوور خەسارەیە. ڕیزبەندیی چاپ و خەسارە جیاوازن.\n- خەمڵاندنی حەبەری KCMY لەسەر ڕووبەری ڕەنگی فایلەکە و کالیبراسیۆنی ماددە و مۆدێلی چاپکەر حیساب دەکرێت. بڕی تۆمارکراوی RIP بە جیا دیارە و بڕەکان بە mL یان L پیشان دەدرێن."
+        "version": "26.12.28",
+        "download_url": "https://github.com/Yasser9888/LUMA-Network/releases/download/v26.12.28/LUMA_Network_Setup_v26.12.28.exe",
+        "sha256": "94c55307cf1b55b0a57948762a786c47c9e71f6d0a0756373b121c9b57696e50",
+        "size": 341938998,
+        "issued_at": 1798409511,
+        "expires_at": 1801001511,
+        "release_notes": "## LUMA Network 26.12.28\n\n### پەیوەندیی چاپ\n- لە Settings → LUMA System → Automatic connections دەتوانیت IPv4ـی کۆمپیوتەری System بنووسیت و Connect بکەیت. IPـەکە پاشەکەوت دەبێت و گەڕانی خۆکاریش بەردەوامە.\n- بۆ کارکردنی پێکەوە هەردوو بەرنامەکە نوێ بکەرەوە. لەسەر کۆمپیوتەری چاپ، فایلەکە لە Documents ئامادە دەبێت. دروستکردنی Nest یان گواستنەوەی دەستی بۆ Downloads دۆخەکە دەکاتە Printing. دوای پشکنینی فایلەکە لە old Download دەبێتە Successfully.\n\n### گەڕاندنەوەی چاپ\n- دوگمەی Print recovery لە پەنجەرەی سەرەکی Network زیاد کرا. فایلی ڕەسەنی چاپ هەڵبژێرە. دوگمەی 100% پیکسڵە ڕەسەنەکان پیشان دەدات. خشتەی پاسەکان لە بەشێکی تایبەتە و دەتوانیت بە Guides هێڵەکان بشاریتەوە.\n- لە MTuTECH 320 cm بۆ ٦ پاس و ٨ ملم، ئەگەر یەک پاس لە کۆتا بەش چاپ کرابێت، ٥ بەشی ناتەواو هەژمار دەکرێن. بڕی حەبر مەزەندەیە. پێش چاپی تەواو نموونەی شوێنی بەیەکگەیشتن تاقی بکەرەوە.\n\n### English\n- Save a private System IPv4 as an additional LAN discovery target. Automatic discovery and authenticated status updates continue. Update both desktop apps.\n- Open Print recovery directly in Network or from Nest history. View original pixels at 100%, hide guides and check the separate pass table. Use the final print raster, original RIP settings and feed direction.\n- Partial-pass compensation supports 2–24 passes. The MTuTECH shortcut uses 6 passes and 8 mm advance. It estimates equal ink per pass. Verify registration and density with Save seam sample at 100% before printing the roll."
     },
     "key_id": "luma-network-update-20261010",
-    "signature": "OxEbUVwms2ABYremLe+NXTLCx1nngCMcbkZM1jojAibtSvC4Rjto+SGtDD2lxfJwSVH7qik8MUUx5fvFqSNGCA=="
+    "signature": "T2WDysahBrCVrP5obOIg1qBRGWwvPw6hsADeOtb4xmulDJwRhAAL3GDY77FVDaUHiaJV4lU7iit+gMf4a8n3DA=="
 }
