@@ -2,14 +2,14 @@
     "payload": {
         "kind": "update",
         "product": "network",
-        "version": "26.12.29",
-        "download_url": "https://github.com/Yasser9888/LUMA-Network/releases/download/v26.12.29/LUMA_Network_Setup_v26.12.29.exe",
-        "sha256": "1294e576c32863ffdc80036ed5be1eabbfc388416c89171541333cecc565ebfa",
-        "size": 342019582,
-        "issued_at": 1798551851,
-        "expires_at": 1801143851,
-        "release_notes": "## LUMA Network 26.12.29\n\n### پەیوەندی لەگەڵ LUMA System\n- لە کۆمپیوتەری چاپ، لە Settings → LUMA System ناونیشانی IPv4ـی System بنووسە و Connect هەڵبژێرە. ئەگەر گەڕانی UDP وەڵامی نەدا، پەیوەندیی ڕاستەوخۆ بە TCP 48525 تاقی دەکرێتەوە.\n- کاتێک فایل لە Documents ئامادە دەبێت و لە لیستەکە دەردەکەوێت، Ready To Print دەنێردرێت. ئەگەر System وەڵامەکەی پەسەند کرد، دواخستنی نوێبوونەوەی لیست نابێتە هۆی دووبارە ناردنەوە.\n- دوای پاشەکەوتکردنی Nest یان داگرتنی دەستی، دۆخ دەبێتە Printing. بۆ Successfully، هەموو فایلە پەیوەندیدارەکانی چاپ پێویستە لە old Download پشتڕاست بکرێنەوە.\n- پشتیوانیی لیستی گەورەتر و ناردنی بەکۆمەڵی دۆخی چاپ باشتر کراوە.\n\n### Print Recovery\n- لە Pass preview بە Original و On roll و Recovery TIFF وێنەی سەرچاوە، خەمڵاندنی چاپی سەر ڕۆڵ و فایلە نوێیەکە بەراورد بکە. بۆ بینینی وردەکارییەکان Zoom to passes هەڵبژێرە.\n- لە LUMA TIFF blend دەتوانیت Off، Fog، Wave، Fog + Wave، Fuzz، Fine، A:SuperFine یان B:SuperFine هەڵبژێریت. کاریگەریی هەڵبژاردنەکە لە پێشبینین و نموونە و TIFFـی کۆتایی دەبینیت.\n- ناوی ڕێکخستنی MainTop/RIP دەتوانرێت بنووسرێت و پاشەکەوت بکرێت. کاریگەرییەکان لە فایلەکەدا دروست دەبن و ڕێکخستنەکانی پرینتەر ناگۆڕن. پێش چاپی ڕۆڵی تەواو، Save seam sample بە قەبارەی ١٠٠٪ و هەمان ڕێکخستنی RIP تاقی بکەرەوە.\n\nبۆ پەیوەندیی نوێ، LUMA System و LUMA Network هەردووکیان بۆ 26.12.29 نوێ بکەرەوە."
+        "version": "27.1.1",
+        "download_url": "https://github.com/Yasser9888/LUMA-Network/releases/download/v27.1.1/LUMA_Network_Setup_v27.1.1.exe",
+        "sha256": "49a29193e1d8b45152ebf4362e480370fed6f192e0329e1e128b7dc08586867f",
+        "size": 342031641,
+        "issued_at": 1798585294,
+        "expires_at": 1801177294,
+        "release_notes": "## LUMA Network 27.1.1\n\n### گەڕان و ڕیزکردنی فایلەکان\n- گەڕان بە ناو و فلتەری بەروار بە جیا لە ڕیزکردن کار دەکەن. لیستی نەگۆڕاو هەموو جارێک لەسەرەتا دروست ناکرێتەوە.\n- لە کاتی ڕیزکردن، شوێنی لیست و فایلە هەڵبژێردراوەکان دەپارێزرێن. بەروار یان قەبارەی ناتەواو ڕیزکردن ناوەستێنێت.\n\n### هەڵبژاردن و نوێکردنەوە\n- هەڵبژاردنی فایل لە لیستی گەورەدا خێراتر بووە. بۆ بینینی کۆی ژمارە، ڕووبەر و کاتی چاپی گرووپێکی گەورە، ماوس لەسەر یەکێک لە فایلە هەڵبژێردراوەکان ڕابگرە.\n- کاتێک لیستی کارەکان لە LUMA System نوێ دەبێتەوە، فایلە نەگۆڕاوەکان پێویستیان بە دروستکردنەوەی وێنەی بچووک نییە.\n- گۆڕینی زانیاریی فایل یان لابردنی لە لیست، زانیاریی کۆنی گەڕان و ڕیزکردنیش نوێ دەکاتەوە.\n\nباشترە LUMA System لەسەر کۆمپیوتەری سەرەکی بۆ 27.1.1 نوێ بکەیتەوە."
     },
     "key_id": "luma-network-update-20261010",
-    "signature": "SgLf7k0ysL+1PjWHGQQvxOjKUNSps9xaoHdAhUlZ46S/P7AQ1jGt4arNrZqhyRZzM/rFBASguQEEPp5/KEczBw=="
+    "signature": "Sr3s2m5kZ1+PAsvQ6xNW+9jOkRcj1U2WGvLCMiosqByvrKksOP1FlQiCM145uDtsYscs0hZOsMLXye0In7guCQ=="
 }
