@@ -2,14 +2,14 @@
     "payload": {
         "kind": "update",
         "product": "network",
-        "version": "26.12.28",
-        "download_url": "https://github.com/Yasser9888/LUMA-Network/releases/download/v26.12.28/LUMA_Network_Setup_v26.12.28.exe",
-        "sha256": "94c55307cf1b55b0a57948762a786c47c9e71f6d0a0756373b121c9b57696e50",
-        "size": 341938998,
-        "issued_at": 1798409511,
-        "expires_at": 1801001511,
-        "release_notes": "## LUMA Network 26.12.28\n\n### پەیوەندیی چاپ\n- لە Settings → LUMA System → Automatic connections دەتوانیت IPv4ـی کۆمپیوتەری System بنووسیت و Connect بکەیت. IPـەکە پاشەکەوت دەبێت و گەڕانی خۆکاریش بەردەوامە.\n- بۆ کارکردنی پێکەوە هەردوو بەرنامەکە نوێ بکەرەوە. لەسەر کۆمپیوتەری چاپ، فایلەکە لە Documents ئامادە دەبێت. دروستکردنی Nest یان گواستنەوەی دەستی بۆ Downloads دۆخەکە دەکاتە Printing. دوای پشکنینی فایلەکە لە old Download دەبێتە Successfully.\n\n### گەڕاندنەوەی چاپ\n- دوگمەی Print recovery لە پەنجەرەی سەرەکی Network زیاد کرا. فایلی ڕەسەنی چاپ هەڵبژێرە. دوگمەی 100% پیکسڵە ڕەسەنەکان پیشان دەدات. خشتەی پاسەکان لە بەشێکی تایبەتە و دەتوانیت بە Guides هێڵەکان بشاریتەوە.\n- لە MTuTECH 320 cm بۆ ٦ پاس و ٨ ملم، ئەگەر یەک پاس لە کۆتا بەش چاپ کرابێت، ٥ بەشی ناتەواو هەژمار دەکرێن. بڕی حەبر مەزەندەیە. پێش چاپی تەواو نموونەی شوێنی بەیەکگەیشتن تاقی بکەرەوە.\n\n### English\n- Save a private System IPv4 as an additional LAN discovery target. Automatic discovery and authenticated status updates continue. Update both desktop apps.\n- Open Print recovery directly in Network or from Nest history. View original pixels at 100%, hide guides and check the separate pass table. Use the final print raster, original RIP settings and feed direction.\n- Partial-pass compensation supports 2–24 passes. The MTuTECH shortcut uses 6 passes and 8 mm advance. It estimates equal ink per pass. Verify registration and density with Save seam sample at 100% before printing the roll."
+        "version": "26.12.29",
+        "download_url": "https://github.com/Yasser9888/LUMA-Network/releases/download/v26.12.29/LUMA_Network_Setup_v26.12.29.exe",
+        "sha256": "1294e576c32863ffdc80036ed5be1eabbfc388416c89171541333cecc565ebfa",
+        "size": 342019582,
+        "issued_at": 1798551851,
+        "expires_at": 1801143851,
+        "release_notes": "## LUMA Network 26.12.29\n\n### پەیوەندی لەگەڵ LUMA System\n- لە کۆمپیوتەری چاپ، لە Settings → LUMA System ناونیشانی IPv4ـی System بنووسە و Connect هەڵبژێرە. ئەگەر گەڕانی UDP وەڵامی نەدا، پەیوەندیی ڕاستەوخۆ بە TCP 48525 تاقی دەکرێتەوە.\n- کاتێک فایل لە Documents ئامادە دەبێت و لە لیستەکە دەردەکەوێت، Ready To Print دەنێردرێت. ئەگەر System وەڵامەکەی پەسەند کرد، دواخستنی نوێبوونەوەی لیست نابێتە هۆی دووبارە ناردنەوە.\n- دوای پاشەکەوتکردنی Nest یان داگرتنی دەستی، دۆخ دەبێتە Printing. بۆ Successfully، هەموو فایلە پەیوەندیدارەکانی چاپ پێویستە لە old Download پشتڕاست بکرێنەوە.\n- پشتیوانیی لیستی گەورەتر و ناردنی بەکۆمەڵی دۆخی چاپ باشتر کراوە.\n\n### Print Recovery\n- لە Pass preview بە Original و On roll و Recovery TIFF وێنەی سەرچاوە، خەمڵاندنی چاپی سەر ڕۆڵ و فایلە نوێیەکە بەراورد بکە. بۆ بینینی وردەکارییەکان Zoom to passes هەڵبژێرە.\n- لە LUMA TIFF blend دەتوانیت Off، Fog، Wave، Fog + Wave، Fuzz، Fine، A:SuperFine یان B:SuperFine هەڵبژێریت. کاریگەریی هەڵبژاردنەکە لە پێشبینین و نموونە و TIFFـی کۆتایی دەبینیت.\n- ناوی ڕێکخستنی MainTop/RIP دەتوانرێت بنووسرێت و پاشەکەوت بکرێت. کاریگەرییەکان لە فایلەکەدا دروست دەبن و ڕێکخستنەکانی پرینتەر ناگۆڕن. پێش چاپی ڕۆڵی تەواو، Save seam sample بە قەبارەی ١٠٠٪ و هەمان ڕێکخستنی RIP تاقی بکەرەوە.\n\nبۆ پەیوەندیی نوێ، LUMA System و LUMA Network هەردووکیان بۆ 26.12.29 نوێ بکەرەوە."
     },
     "key_id": "luma-network-update-20261010",
-    "signature": "T2WDysahBrCVrP5obOIg1qBRGWwvPw6hsADeOtb4xmulDJwRhAAL3GDY77FVDaUHiaJV4lU7iit+gMf4a8n3DA=="
+    "signature": "SgLf7k0ysL+1PjWHGQQvxOjKUNSps9xaoHdAhUlZ46S/P7AQ1jGt4arNrZqhyRZzM/rFBASguQEEPp5/KEczBw=="
 }
